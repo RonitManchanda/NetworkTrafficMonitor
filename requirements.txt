@@ -1,0 +1,7 @@
+dash==2.17.1
+flask==3.0.3
+plotly==5.22.0
+numpy==1.26.4
+pandas==2.2.2
+scapy==2.5.0
+pyyaml==6.0.2
