@@ -24,6 +24,20 @@ Captured traffic can be exported to **CSV** for offline analysis or **PCAP** for
 
 
 ---
+## Project Structure
+├── dashboard.py # Dash + Flask web app
+
+├── capture.py # Packet sniffer thread & blacklist utilities
+
+├── config.yaml # Main configuration
+
+├── blacklist.txt # Blacklisted IPs/CIDRs
+
+├── requirements.txt # Python dependencies
+
+└── captures/ # Generated CSV + PCAP files
+
+---
 
 ## Setup & Usage
 
